@@ -42,7 +42,7 @@
     "bcrypt": "^5.0.1",
     "connect-pg-simple": "^7.0.0",
     "dataloader": "^2.0.0",
-    "express-session": "^1.17.2",
+    "express-session": "^1.18.2",
     "graphql": "^15.8.0",
     "nanoid": "^3.1.31",
     "nestjs-stripe": "^1.0.0",
